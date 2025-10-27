@@ -80,7 +80,7 @@ jobs:
           fi
 
       - name: 上传构建报告
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         if: always()
         with:
           name: build-report-${{ github.run_number }}
