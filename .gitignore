@@ -18,6 +18,16 @@ dist-ssr
 build
 *.local
 
+# Vite build output
+.svelte-kit/
+
+# Production builds
+dist-server/
+dist-client/
+
+# Vite cache
+.vite/
+
 # Environment variables
 .env
 .env.local
@@ -44,6 +54,9 @@ jspm_packages/
 
 # TypeScript cache
 *.tsbuildinfo
+
+# TS/Vite incremental cache
+.tsx/type-cache
 
 # Optional npm cache directory
 .npm
@@ -140,6 +153,18 @@ temp/
 test-results/
 playwright-report/
 coverage/
+
+# Vitest cache
+tests/unit/.vite-cache/
+
+# Test coverage
+.nyc_output/
+coverage/
+lcov-report/
+
+# Jest
+test-reports/
+.jest-cache/
 
 # IDE and editor files
 *.swp
